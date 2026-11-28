@@ -238,6 +238,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           products: [
             {
               id: "staticroom-white-runtz",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "White Runtz🌴🍦",
               flag: "🇺🇸",
               farm: "Static Room 🧤🫆💗",
