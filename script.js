@@ -28,6 +28,81 @@ document.addEventListener("DOMContentLoaded", function () {
       farmCount: 11,
       farms: [
          {
+          id: "no-farm",
+          name: "Apiculteur farm 🐝🍯",
+          icon: "🌴",
+          badgeText: "Double Static / Frozen • 3 référence",
+          products: [
+            {
+              id: "mimosa evo",
+              name: "mimosa evo 🎸",
+              flag: "🌴",
+              farm: "Apiculteur farm 🐝🍯",
+              type: "Double Static",
+              image: "ProductME.png",
+              video: "VideoME.mov",
+              description:
+                "Double Static 🔌",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "5g",
+                  price: 50,
+                },
+                {
+                  weight: "10g",
+                  price: 100,
+                },
+              ],
+            },
+            {
+              id: "Mimosa",
+              name: "Mimosa 💨",
+              flag: "🌴",
+              farm: "Apiculteur farm 🐝🍯",
+              type: "Frozen",
+              image: "ProductMI.png",
+              video: "VideoMI.mov",
+              description:
+                "Frozen 🧊",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2,5g",
+                  price: 20,
+                },
+                {
+                  weight: "10g",
+                  price: 80,
+                },
+              ],
+            },
+            {
+              id: "no-farm-tropical-mango",
+              outOfStock: true, // Produit indisponible : aucune commande possible
+              name: "Tropical Mango 🥭",
+              flag: "🌴",
+              farm: "Apiculteur farm 🐝🍯",
+              type: "Double Static",
+              image: "ProductAP.png",
+              video: "VideoAP.mov",
+              description:
+                "Un double static préparer par un passioner pour vous faire le meilleur travail  possible c est du top.\n Le Produit qui parle à ma place ‼️\n Rapport Qualité Prix 🥇 🏆",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "5g",
+                  price: 50,
+                },
+                {
+                  weight: "10g",
+                  price: 100,
+                },
+              ],
+            },
+          ],
+        },
+         {
           id: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
           name: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
           icon: "🌴",
@@ -692,37 +767,6 @@ Les meilleurs h du monde 🌎🧤🏆`,
             },
           ],
         },
-        {
-          id: "no-farm",
-          name: "Apiculteur farm 🐝🍯",
-          icon: "🌴",
-          badgeText: "Double Static • 1 référence",
-          products: [
-            {
-              id: "no-farm-tropical-mango",
-              outOfStock: true, // Produit indisponible : aucune commande possible
-              name: "Tropical Mango 🥭",
-              flag: "🌴",
-              farm: "Apiculteur farm 🐝🍯",
-              type: "Double Static",
-              image: "ProductAP.png",
-              video: "VideoAP.mov",
-              description:
-                "Un double static préparer par un passioner pour vous faire le meilleur travail  possible c est du top.\n Le Produit qui parle à ma place ‼️\n Rapport Qualité Prix 🥇 🏆",
-              promoEligible: false,
-              tarifs: [
-                {
-                  weight: "5g",
-                  price: 50,
-                },
-                {
-                  weight: "10g",
-                  price: 100,
-                },
-              ],
-            },
-          ],
-        },
       ],
     },
     {
@@ -743,6 +787,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "OreoZ",
               name: "OreoZ 🍪",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇪🇸",
               farm: "Flower spain 🇪🇸",
               type: "Flower",
@@ -765,6 +810,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "Banana runtz",
               name: "Banana runtz 🍌",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇪🇸",
               farm: "Flower spain 🇪🇸",
               type: "Bags",
