@@ -192,8 +192,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
               promoEligible: false,
               tarifs: [
                 {
-                  weight: "5g",
-                  price: 350,
+                  weight: "1g",
+                  price: 70,
                 },
               ],
             },
