@@ -28,6 +28,37 @@ document.addEventListener("DOMContentLoaded", function () {
       farmCount: 11,
       farms: [
          {
+          id: "caliplates",
+          name: "Caliplates 🌴🧨",
+          icon: "🍬",
+          badgeText: "Single Source • 1 référence",
+          products: [
+            {
+              id: "zuru",
+              name: "Zuru ⭐️",
+              flag: "🍬",
+              farm: "Caliplates 🌴🧨",
+              type: "Single Source",
+              image: "ProductZU.png",
+              video: "VideoZU.mov",
+              description:
+                `🇺🇸 CALI PLATES – NOT JUST HASH, IT’S A STANDARD. 🇺🇸
+Quand on parle de la scène américaine, certains noms se démarquent. CALI PLATES fait partie de ces noms qui attirent l’attention des passionnés de hash.
+💎 Une identité californienne. 🔥 Un univers premium. 🌴 Une signature inspirée de la West Coast. 🏆 Une marque qui revendique sa place dans la culture américaine du hash.
+
+L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+               
+              ],
+            },
+          ],
+        },
+         {
           id: "no-farm",
           name: "Apiculteur farm 🐝🍯",
           icon: "🌴",
@@ -780,6 +811,126 @@ Les meilleurs h du monde 🌎🧤🏆`,
       farmCount: 1,
       farms: [
         {
+          id: "Wizard trees 🧙‍♂️🔮",
+          name: "Wizard trees 🧙‍♂️🔮",
+          icon: "🇺🇸",
+          badgeText: "Bags • 4 références",
+          products: [
+            {
+              id: "tidebanger",
+              name: "Tidebanger",
+              flag: "🇺🇸",
+              farm: "Wizard trees 🧙‍♂️🔮",
+              type: "Flower",
+              image: "ProductTD.png",
+              video: "VideoTD.mov",
+              description:
+                `WIZARD TREES – L’EXCELLENCE A UN NOM
+Bienvenue dans l’univers de Wizard Trees basée à Los Angeles c’est une marque reconnue pour son identité forte, son esthétique distinctive et son univers premium
+Plus qu’un nom, Wizard Trees représente une véritable signature dans la culture cannabis. L’une des meilleurs herbe du monde 
+✨ Une identité unique🌱 Un univers premium🧙 Une signature qui ne passe pas inaperçue
+🌎 Vendu dans les plus grand coffeeshop internationaux
+
+L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
+              promoEligible: false,
+              tarifs: [
+               {
+                  weight: "3,5g",
+                  price: 120,
+                },
+                {
+                  weight: "3 bags",
+                  price: 300,
+                },
+              ],
+            },
+            {
+              id: "flashbang",
+              name: "Flashbang",
+              flag: "🇺🇸",
+              farm: "Wizard trees 🧙‍♂️🔮",
+              type: "Flower",
+              image: "ProductFL.png",
+              video: "VideoFL.mov",
+              description:
+                `WIZARD TREES – L’EXCELLENCE A UN NOM
+Bienvenue dans l’univers de Wizard Trees basée à Los Angeles c’est une marque reconnue pour son identité forte, son esthétique distinctive et son univers premium
+Plus qu’un nom, Wizard Trees représente une véritable signature dans la culture cannabis. L’une des meilleurs herbe du monde 
+✨ Une identité unique🌱 Un univers premium🧙 Une signature qui ne passe pas inaperçue
+🌎 Vendu dans les plus grand coffeeshop internationaux
+
+L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
+              promoEligible: false,
+              tarifs: [
+               {
+                  weight: "3,5g",
+                  price: 120,
+                },
+                {
+                  weight: "3 bags",
+                  price: 300,
+                },
+              ],
+            },
+            {
+              id: "antidote",
+              name: "Antidote",
+              flag: "🇺🇸",
+              farm: "Wizard trees 🧙‍♂️🔮",
+              type: "Flower",
+              image: "ProductATT.png",
+              video: "VideoATT.mov",
+              description:
+                `WIZARD TREES – L’EXCELLENCE A UN NOM
+Bienvenue dans l’univers de Wizard Trees basée à Los Angeles c’est une marque reconnue pour son identité forte, son esthétique distinctive et son univers premium
+Plus qu’un nom, Wizard Trees représente une véritable signature dans la culture cannabis. L’une des meilleurs herbe du monde 
+✨ Une identité unique🌱 Un univers premium🧙 Une signature qui ne passe pas inaperçue
+🌎 Vendu dans les plus grand coffeeshop internationaux
+
+L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
+              promoEligible: false,
+              tarifs: [
+               {
+                  weight: "3,5g",
+                  price: 120,
+                },
+                {
+                  weight: "3 bags",
+                  price: 300,
+                },
+              ],
+            },
+            {
+              id: "riptide",
+              name: "Riptide",
+              flag: "🇺🇸",
+              farm: "Wizard trees 🧙‍♂️🔮",
+              type: "Flower",
+              image: "ProductRI.png",
+              video: "VideoRI.mov",
+              description:
+                `WIZARD TREES – L’EXCELLENCE A UN NOM
+Bienvenue dans l’univers de Wizard Trees basée à Los Angeles c’est une marque reconnue pour son identité forte, son esthétique distinctive et son univers premium
+Plus qu’un nom, Wizard Trees représente une véritable signature dans la culture cannabis. L’une des meilleurs herbe du monde 
+✨ Une identité unique🌱 Un univers premium🧙 Une signature qui ne passe pas inaperçue
+🌎 Vendu dans les plus grand coffeeshop internationaux
+
+L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "3,5g",
+                  price: 120,
+                },
+                {
+                  weight: "3 bags",
+                  price: 300,
+                },
+              ],
+            },
+          ],
+        },
+        {
           id: "Flower spain 🇪🇸",
           name: "Flower spain 🇪🇸",
           icon: "🇪🇸",
@@ -948,42 +1099,357 @@ Les meilleurs h du monde 🌎🧤🏆`,
   ];
 
 
-  // MINI PACK USA : catégorie indépendante, au-dessus des farms classiques.
-  // Les trois éléments sont sélectionnables depuis la fiche du pack.
-  // CaliPlate n'est pas référencé dans le catalogue : variante à confirmer.
-  const miniPackUSA = {
-    id: "mini-pack-usa-150",
-    name: "🇺🇸 MINI PACK USA",
-    flag: "🇺🇸",
-    farm: "ORIGINAL68 · PACKS USA",
-    type: "Pack USA · 5,5 g",
-    image: "Original68_Logo.jpg",
-    video: "",
-    description: "🇺🇸 MINI PACK USA · OFFRE LIMITÉE\n\n1 g de Humboldt ou Static Room\n1 bag Cali Top Shelf de 3,5 g\n1 g de Liquid Farm ou CaliPlate\n\nChoisis chaque référence ci-dessous. Prix unique : 150 € au lieu de 180 € (30 € économisés).",
-    oldPrice: 180,
-    packTotalWeight: "5,5 g",
-    promoEligible: false,
-    tarifs: [{weight:"1 pack 5,5g", price:150}],
-    packSlots: [
-      { id:"hash", label:"1 g · Humboldt / Static Room", options:[
-        {id:"humboldt-grape-gas", name:"Humboldt — Grape Gas", productId:"humboldt-grape-gas"},
-        {id:"staticroom-white-runtz", name:"Static Room — White Runtz", productId:"staticroom-white-runtz"},
-        {id:"staticroom-cereal-milk", name:"Static Room — Cereal Milk", productId:"staticroom-cereal-milk"}
-      ]},
-      { id:"bag", label:"1 bag · Cali Top Shelf (3,5 g)", options:[
-        {id:"cali-bolo-runtz", name:"Bolo Runtz — 3,5 g", productId:"cali-bolo-runtz"},
-        {id:"cali-melted-cherries", name:"Melted Cherries — 3,5 g", productId:"cali-melted-cherries"}
-      ]},
-      { id:"extract", label:"1 g · Liquid Farm / CaliPlate", options:[
-        {id:"red-planet", name:"Liquid Farm — Red Planet", productId:"Red planet"},
-        {id:"papaya", name:"Liquid Farm — Papaya", productId:"liquid-papaya"},
-        {id:"caliplate", name:"CaliPlate"}
-      ]}
-    ]
-  };
 
-  // PACK ANONYMUZ : 2g de chaque type, variantes sélectionnables.
-  // Les références en rupture sont automatiquement exclues du sélecteur.
+
+  // PACKS · Nouvelle sélection du 30/11/2026. Tous les packs sont regroupés.
+  const packPromoImage = "PackOriginal68_Offres.jpg";
+  const packUSA = {
+  "id": "pack-usa-170",
+  "name": "🇺🇸 PACK USA",
+  "flag": "🇺🇸",
+  "farm": "ORIGINAL68 · PACKS",
+  "type": "Pack USA · 5,5 g",
+  "image": "PackOriginal68_Offres.jpg",
+  "video": "",
+  "description": "🇺🇸 PACK USA · OFFRE 🎁\n\n1 g Static Room\n1 g Humboldt\n3,5 g Bolo Runtz ou Melted Cherries\n\nChoisis les références. 170 € au lieu de 200 € (30 € économisés).",
+  "oldPrice": 200,
+  "packTotalWeight": "5,5 g",
+  "promoEligible": false,
+  "tarifs": [
+    {
+      "weight": "1 pack 5,5 g",
+      "price": 170
+    }
+  ],
+  "packSlots": [
+    {
+      "id": "staticroom",
+      "label": "1 g · Static Room",
+      "options": [
+        {
+          "id": "staticroom-cereal-milk",
+          "name": "Static Room — Cereal Milk",
+          "productId": "staticroom-cereal-milk"
+        },
+        {
+          "id": "staticroom-white-runtz",
+          "name": "Static Room — White Runtz",
+          "productId": "staticroom-white-runtz"
+        }
+      ]
+    },
+    {
+      "id": "humboldt",
+      "label": "1 g · Humboldt",
+      "options": [
+        {
+          "id": "humboldt-grape-gas",
+          "name": "Humboldt — Grape Gas",
+          "productId": "humboldt-grape-gas"
+        },
+        {
+          "id": "humboldt-red-bull",
+          "name": "Humboldt — Red Bull",
+          "productId": "humboldt-red-bull"
+        },
+        {
+          "id": "humboldt-purple-dream",
+          "name": "Humboldt — Purple Dream",
+          "productId": "humboldt-purple-dream"
+        }
+      ]
+    },
+    {
+      "id": "cali-bag",
+      "label": "3,5 g · Bolo Runtz ou Melted Cherries",
+      "options": [
+        {
+          "id": "cali-bolo-runtz",
+          "name": "Cali — Bolo Runtz",
+          "productId": "cali-bolo-runtz"
+        },
+        {
+          "id": "cali-melted-cherries",
+          "name": "Cali — Melted Cherries",
+          "productId": "cali-melted-cherries"
+        }
+      ]
+    }
+  ]
+};
+
+  const packUSAStrong = {
+  "id": "pack-usa-strong-300",
+  "name": "🇺🇸🚀 PACK USA STRONG",
+  "flag": "🇺🇸",
+  "farm": "ORIGINAL68 · PACKS",
+  "type": "Pack USA Strong · 9,5 g",
+  "image": "PackOriginal68_Offres.jpg",
+  "video": "",
+  "description": "🇺🇸🚀💪 PACK USA STRONG · OFFRE 🎁\n\n1 g Sifty Kreme\n1 g Humboldt\n1 g Static Room\n1 g Cali Plates\n3,5 g Wizard Trees\n2 g Cali\n\nChoisis tes références. 300 € au lieu de 370 € (70 € économisés).",
+  "oldPrice": 370,
+  "packTotalWeight": "9,5 g",
+  "promoEligible": false,
+  "tarifs": [
+    {
+      "weight": "1 pack 9,5 g",
+      "price": 300
+    }
+  ],
+  "packSlots": [
+    {
+      "id": "sifty",
+      "label": "1 g · Sifty Kreme",
+      "options": [
+        {
+          "id": "sifty-five-strains",
+          "name": "Sifty Kreme — Mix 5 Strains",
+          "productId": "sifty-five-strains"
+        }
+      ]
+    },
+    {
+      "id": "humboldt",
+      "label": "1 g · Humboldt",
+      "options": [
+        {
+          "id": "humboldt-grape-gas",
+          "name": "Humboldt — Grape Gas",
+          "productId": "humboldt-grape-gas"
+        },
+        {
+          "id": "humboldt-red-bull",
+          "name": "Humboldt — Red Bull",
+          "productId": "humboldt-red-bull"
+        },
+        {
+          "id": "humboldt-purple-dream",
+          "name": "Humboldt — Purple Dream",
+          "productId": "humboldt-purple-dream"
+        }
+      ]
+    },
+    {
+      "id": "staticroom",
+      "label": "1 g · Static Room",
+      "options": [
+        {
+          "id": "staticroom-cereal-milk",
+          "name": "Static Room — Cereal Milk",
+          "productId": "staticroom-cereal-milk"
+        },
+        {
+          "id": "staticroom-white-runtz",
+          "name": "Static Room — White Runtz",
+          "productId": "staticroom-white-runtz"
+        }
+      ]
+    },
+    {
+      "id": "caliplates",
+      "label": "1 g · Cali Plates",
+      "options": [
+        {
+          "id": "zuru",
+          "name": "Cali Plates — Zuru",
+          "productId": "zuru"
+        }
+      ]
+    },
+    {
+      "id": "wizard",
+      "label": "3,5 g · Wizard Trees",
+      "options": [
+        {
+          "id": "tidebanger",
+          "name": "Wizard Trees — Tidebanger",
+          "productId": "tidebanger"
+        },
+        {
+          "id": "flashbang",
+          "name": "Wizard Trees — Flashbang",
+          "productId": "flashbang"
+        },
+        {
+          "id": "antidote",
+          "name": "Wizard Trees — Antidote",
+          "productId": "antidote"
+        },
+        {
+          "id": "riptide",
+          "name": "Wizard Trees — Riptide",
+          "productId": "riptide"
+        }
+      ]
+    },
+    {
+      "id": "cali",
+      "label": "2 g · Cali",
+      "options": [
+        {
+          "id": "candy fumez ",
+          "name": "Cali — Candy Fumez",
+          "productId": "candy fumez "
+        },
+        {
+          "id": "Animal tree",
+          "name": "Cali — Animal Tree",
+          "productId": "Animal tree"
+        },
+        {
+          "id": "big mike",
+          "name": "Cali — Big Mike",
+          "productId": "big mike"
+        },
+        {
+          "id": "cali-bolo-runtz",
+          "name": "Cali — Bolo Runtz",
+          "productId": "cali-bolo-runtz"
+        },
+        {
+          "id": "cali-melted-cherries",
+          "name": "Cali — Melted Cherries",
+          "productId": "cali-melted-cherries"
+        }
+      ]
+    }
+  ]
+};
+
+  const packOriginal = {
+  "id": "pack-original-150",
+  "name": "🎁😎 PACK ORIGINAL",
+  "flag": "🎁",
+  "farm": "ORIGINAL68 · PACKS",
+  "type": "Pack Original · 13 g",
+  "image": "PackOriginal68_Offres.jpg",
+  "video": "",
+  "description": "🎁😎🧨 PACK ORIGINAL · OFFRE 🎅🏻\n\n4 g Cali (2 sortes différentes, 2 g chacune)\n2 g Sultan Static Anonymuz\n1 g Orange Runtz Double Static\n1 g Mimosa Evo Double Static\n5 g Double Static Apiculteur Farm\n\nChoisis les deux sortes Cali et les autres références. 150 € au lieu de 200 € (50 € économisés).",
+  "oldPrice": 200,
+  "packTotalWeight": "13 g",
+  "promoEligible": false,
+  "tarifs": [
+    {
+      "weight": "1 pack 13 g",
+      "price": 150
+    }
+  ],
+  "packSlots": [
+    {
+      "id": "cali-variete-1",
+      "label": "2 g · Cali — première variété",
+      "options": [
+        {
+          "id": "candy fumez ",
+          "name": "Cali — Candy Fumez",
+          "productId": "candy fumez "
+        },
+        {
+          "id": "Animal tree",
+          "name": "Cali — Animal Tree",
+          "productId": "Animal tree"
+        },
+        {
+          "id": "big mike",
+          "name": "Cali — Big Mike",
+          "productId": "big mike"
+        },
+        {
+          "id": "cali-bolo-runtz",
+          "name": "Cali — Bolo Runtz",
+          "productId": "cali-bolo-runtz"
+        },
+        {
+          "id": "cali-melted-cherries",
+          "name": "Cali — Melted Cherries",
+          "productId": "cali-melted-cherries"
+        }
+      ]
+    },
+    {
+      "id": "cali-variete-2",
+      "label": "2 g · Cali — deuxième variété (différente)",
+      "options": [
+        {
+          "id": "candy fumez ",
+          "name": "Cali — Candy Fumez",
+          "productId": "candy fumez "
+        },
+        {
+          "id": "Animal tree",
+          "name": "Cali — Animal Tree",
+          "productId": "Animal tree"
+        },
+        {
+          "id": "big mike",
+          "name": "Cali — Big Mike",
+          "productId": "big mike"
+        },
+        {
+          "id": "cali-bolo-runtz",
+          "name": "Cali — Bolo Runtz",
+          "productId": "cali-bolo-runtz"
+        },
+        {
+          "id": "cali-melted-cherries",
+          "name": "Cali — Melted Cherries",
+          "productId": "cali-melted-cherries"
+        }
+      ]
+    },
+    {
+      "id": "sultan",
+      "label": "2 g · Sultan Static Anonymuz",
+      "options": [
+        {
+          "id": "tropicali",
+          "name": "Anonymuz — Tropicali",
+          "productId": "tropicali"
+        },
+        {
+          "id": "Tangie",
+          "name": "Anonymuz — Tangie",
+          "productId": "Tangie"
+        }
+      ]
+    },
+    {
+      "id": "orange-runtz",
+      "label": "1 g · Orange Runtz Double Static",
+      "options": [
+        {
+          "id": "nova-static-orange-runtz",
+          "name": "Nova — Orange Runtz",
+          "productId": "nova-static-orange-runtz"
+        }
+      ]
+    },
+    {
+      "id": "mimosa-evo",
+      "label": "1 g · Mimosa Evo Double Static",
+      "options": [
+        {
+          "id": "mimosa evo",
+          "name": "Apiculteur Farm — Mimosa Evo",
+          "productId": "mimosa evo"
+        }
+      ]
+    },
+    {
+      "id": "double-static-apiculteur",
+      "label": "5 g · Double Static Apiculteur Farm",
+      "options": [
+        {
+          "id": "mimosa evo",
+          "name": "Apiculteur Farm — Mimosa Evo (5 g)",
+          "productId": "mimosa evo"
+        }
+      ]
+    }
+  ]
+};
+
+  // PACK ANONYMUZ inchangé (tarifs, références et logo conservés).
   const packAnonymuz = {
     id: "pack-anonymuz-100",
     name: "🌙 PACK ANONYMUZ",
@@ -1014,14 +1480,30 @@ Les meilleurs h du monde 🌎🧤🏆`,
       ]}
     ]
   };
+  // Un seul point d'entrée PACKS sur l'accueil et dans l'onglet Farms.
+  // Au clic : les quatre offres conservent leurs fiches et sélecteurs individuels.
+  const PACK_FARM_ID = "original68-packs-collectif";
   appData.unshift({
-    id:"PACKS", name:"PACKS 🎁", quality:"PACKS",
-    image:"Original68_Logo.jpg", icon:"🎁", farmCount:2, productCount:2,
-    farms:[
-      {id:"mini-pack-usa-farm", name:"🇺🇸 MINI PACK USA", icon:"🇺🇸", badgeText:"Offre 150 € · au lieu de 180 €", products:[miniPackUSA]},
-      {id:"pack-anonymuz-farm", name:"🌙 PACK ANONYMUZ", icon:"🌙", badgeText:"Offre 100 € · au lieu de 120 €", products:[packAnonymuz]}
+    id: "PACKS", name: "PACKS 🎁", quality: "PACKS",
+    image: packPromoImage, icon: "🎁", farmCount: 1, productCount: 4,
+    farms: [
+      {
+        id: PACK_FARM_ID,
+        name: "🎁 PACKS ORIGINAL68",
+        icon: "🎁",
+        badgeText: "4 offres · de 100 € à 300 €",
+        products: [packUSA, packUSAStrong, packOriginal, packAnonymuz]
+      }
     ]
   });
+
+  // Les nouveaux produits de Cali Plates et Wizard Trees entrent dans les compteurs.
+  for (const category of appData) {
+    if (Array.isArray(category.farms)) {
+      category.farmCount = category.farms.length;
+      category.productCount = category.farms.reduce((n, farm) => n + (farm.products?.length || 0), 0);
+    }
+  }
 
   // Logos des farms dans les sous-catégories HASH et WEED.
   // Les 5 derniers logos sont découpés directement dans le menu fourni.
@@ -1030,7 +1512,9 @@ Les meilleurs h du monde 🌎🧤🏆`,
     "golden-drytech": "logos-farms/FarmGoldenDrytech.png",
     "nova-farm": "logos-farms/FarmNova.png",
     anonymuz: "logos-farms/FarmAnonymuz.png",
-    "pack-anonymuz-farm": "logos-farms/FarmAnonymuz.png",
+    [PACK_FARM_ID]: packPromoImage,
+    "caliplates": "logos-farms/FarmCaliPlates.jpg",
+    "Wizard trees 🧙‍♂️🔮": "logos-farms/FarmWizardTrees.jpg",
     "paradise-valley": "logos-farms/FarmParadiseValley.png",
     smuggler: "logos-farms/FarmSmuggler.png",
     "quality-can-you-taste": "logos-farms/FarmQualityCanYouTaste.png",
@@ -1041,8 +1525,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
     "cali-topshelf": "logos-farms/FarmCaliTopshelf.png",
   };
   function farmMonogram(name) {
-    // Sur la page d'accueil, l'icône du Mini Pack USA remplace le monogramme « MP ».
-    if (String(name || "").toUpperCase().includes("MINI PACK USA")) return "🇺🇸";
+    // Icône de secours si un logo de pack n'est pas encore chargé.
+    if (String(name || "").toUpperCase().includes("PACK USA")) return "🇺🇸";
     const parts = name
       .replace(/[^A-Za-z0-9 ]/g, "")
       .split(/\s+/)
@@ -1155,6 +1639,15 @@ Les meilleurs h du monde 🌎🧤🏆`,
     });
   }
 
+  // Par défaut, on montre une SEULE carte pour les quatre packs.
+  // Quand on sélectionne PACKS (catégorie ou farm), on déroule les quatre offres.
+  // Une recherche textuelle continue à trouver les packs individuellement.
+  const isPackPreview = (farm) =>
+    farm.id === PACK_FARM_ID &&
+    discoveryCategory === "ALL" &&
+    discoveryFarm === "ALL" &&
+    !discoverySearch.trim();
+
   function renderDiscovery() {
     const totalProducts = discoveryAllProducts.length;
     document.getElementById("o68-stat-products").textContent = totalProducts;
@@ -1185,7 +1678,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
       `<button type="button" class="o68-farm-card ${discoveryFarm === "ALL" ? "active" : ""}" data-discovery-farm="ALL" aria-pressed="${discoveryFarm === "ALL"}"><span class="o68-farm-placeholder">✦</span><strong>TOUTES LES FARMS</strong><small>Voir tout</small></button>`,
       ...filteredFarms.map(
         (f) =>
-          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.products.length} réf.</small></button>`,
+          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "4 PACKS" : `${f.products.length} réf.`}</small></button>`,
       ),
     ].join("");
     const search = discoverySearch.toLocaleLowerCase("fr-FR");
@@ -1211,7 +1704,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
         return { farm, products };
       })
       .filter((g) => g.products.length);
-    const count = groups.reduce((n, g) => n + g.products.length, 0);
+    // Le compteur affiche 1 entrée pour le groupe fermé, 4 après ouverture.
+    const count = groups.reduce((n, g) => n + (isPackPreview(g.farm) ? 1 : g.products.length), 0);
     document.getElementById("o68-results-count").textContent =
       `${count} résultat${count > 1 ? "s" : ""}`;
     const target = document.getElementById("product-list");
@@ -1222,6 +1716,17 @@ Les meilleurs h du monde 🌎🧤🏆`,
     }
     target.innerHTML = groups
       .map(({ farm, products }) => {
+        if (isPackPreview(farm)) {
+          return `<button type="button" class="o68-packs-hub" data-pack-open aria-label="Découvrir les 4 packs Original68">
+            <img class="o68-packs-hub-image" src="${escapeHtml(packPromoImage)}" alt="Visuel Original68" loading="lazy">
+            <span class="o68-packs-hub-content">
+              <span class="o68-packs-hub-kicker">✦ OFFRES SPÉCIALES</span>
+              <strong>🎁 PACKS ORIGINAL68</strong>
+              <span class="o68-packs-hub-meta">4 packs réunis au même endroit</span>
+              <span class="o68-packs-hub-action">Voir les 4 packs <span aria-hidden="true">›</span></span>
+            </span>
+          </button>`;
+        }
         const heading = `<div class="o68-farm-group-heading">${discoveryFarmVisual(farm)}<strong>${escapeHtml(farm.name)}</strong><small>${products.length} produit${products.length > 1 ? "s" : ""}</small></div>`;
         const cards = products
           .map((product) => {
@@ -1247,6 +1752,14 @@ Les meilleurs h du monde 🌎🧤🏆`,
   }
 
   function setupDiscoveryControls() {
+    // Ouverture du regroupement depuis l'accueil : affiche les quatre vrais packs.
+    document.getElementById("product-list").addEventListener("click", (event) => {
+      if (!event.target.closest("[data-pack-open]")) return;
+      discoveryCategory = "PACKS";
+      discoveryFarm = PACK_FARM_ID;
+      renderDiscovery();
+      document.querySelector(".o68-products-heading")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
     document
       .getElementById("o68-category-tabs")
       .addEventListener("click", (e) => {
@@ -1289,6 +1802,9 @@ Les meilleurs h du monde 🌎🧤🏆`,
       renderDiscovery();
     });
     document.getElementById("nav-farms").addEventListener("click", () => {
+      // L'onglet Farms revient à la liste complète (dont l'unique carte Packs).
+      discoveryCategory = "ALL";
+      discoveryFarm = "ALL";
       currentView = "discovery";
       showPage("page-home");
       renderDiscovery();
@@ -1602,7 +2118,11 @@ Les meilleurs h du monde 🌎🧤🏆`,
 
       const category = appData.find((c) => c.id === currentCategoryId);
       const farm = category.farms.find((f) => f.id === currentFarmId);
-      createBackButton("back-to-farms-btn", farm.name);
+      if (currentCategoryId === "PACKS") {
+        createBackButton("back-to-categories-btn", "PACKS 🎁");
+      } else {
+        createBackButton("back-to-farms-btn", farm.name);
+      }
     }
   }
 
@@ -1975,7 +2495,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             return `<label class="o68-pack-choice" for="o68-pack-select-${escapeHtml(slot.id)}">
               <span>${escapeHtml(slot.label)}</span>
               <select id="o68-pack-select-${escapeHtml(slot.id)}" class="o68-pack-select" data-slot-id="${escapeHtml(slot.id)}">
-                ${available.map(opt => `<option value="${escapeHtml(opt.id)}">${escapeHtml(opt.name)}</option>`).join("")}
+                ${available.map(opt => `<option value="${escapeHtml(opt.id)}" ${product.id === "pack-original-150" && slot.id === "cali-variete-2" && available.indexOf(opt) === 1 ? "selected" : ""}>${escapeHtml(opt.name)}</option>`).join("")}
               </select></label>`;
           }).join("")}
         </div>` : "";
@@ -2281,6 +2801,9 @@ ${packChoiceHTML}
       if (!pageId) return;
       if (pageId === "page-contact") renderContactPage();
       if (pageId === "page-home") {
+        // Accueil = aperçu compact ; les 4 packs se déroulent au clic.
+        discoveryCategory = "ALL";
+        discoveryFarm = "ALL";
         currentView = "discovery";
         currentCategoryId = null;
         currentFarmId = null;
@@ -2302,6 +2825,18 @@ ${packChoiceHTML}
       const category = appData.find(
         (c) => c.id === categoryCard.dataset.categoryId,
       );
+      if (!category) return;
+
+      if (category.id === "PACKS") {
+        currentView = "products";
+        currentCategoryId = "PACKS";
+        currentFarmId = PACK_FARM_ID;
+        currentFilters.type = "all";
+        currentFilters.searchTerm = "";
+        document.getElementById("search-filter").value = "";
+        renderHomePage();
+        return;
+      }
 
       if (category.products) {
         // Si produits directs (Edibles, Extract)
@@ -2413,11 +2948,19 @@ ${packChoiceHTML}
           for (const slot of product.packSlots) {
             const choiceId = document.getElementById(`o68-pack-select-${slot.id}`)?.value;
             const selectedOption = slot.options.find(o => o.id === choiceId);
-            if (!selectedOption) {showNotification("Sélectionne les trois éléments du pack."); return;}
+            if (!selectedOption) { showNotification("Sélectionne tous les éléments du pack."); return; }
             if (selectedOption.productId && getProductById(selectedOption.productId)?.outOfStock) {
               showNotification("Cette référence est en rupture : choisis-en une autre."); return;
             }
             packSelections.push({id:selectedOption.id, slot:slot.label, name:selectedOption.name});
+          }
+          if (product.id === "pack-original-150") {
+            const cali1 = packSelections.find(s => s.slot.startsWith("2 g · Cali — première"));
+            const cali2 = packSelections.find(s => s.slot.startsWith("2 g · Cali — deuxième"));
+            if (!cali1 || !cali2 || cali1.id === cali2.id) {
+              showNotification("Choisis deux variétés Cali différentes pour ce pack.");
+              return;
+            }
           }
         }
         addToCart(btn.dataset.productId, selected.weight, selected.price, packSelections);
