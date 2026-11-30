@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
           products: [
             {
               id: "zuru",
-              name: "Zuru ⭐️",
+              name: "Zuru 🫎",
               flag: "🍬",
               farm: "Caliplates 🌴🧨",
               type: "Single Source",
@@ -2498,6 +2498,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                 ${available.map(opt => `<option value="${escapeHtml(opt.id)}" ${product.id === "pack-original-150" && slot.id === "cali-variete-2" && available.indexOf(opt) === 1 ? "selected" : ""}>${escapeHtml(opt.name)}</option>`).join("")}
               </select></label>`;
           }).join("")}
+          <p class="o68-pack-fixed-notice" role="note">⚠️ Les produits de ce pack ne sont pas interchangeables. Seules les références proposées ci-dessus peuvent être choisies : aucun échange contre un autre produit n’est possible.</p>
         </div>` : "";
 
     // --- DANS TA FONCTION renderProductPage ---
