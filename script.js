@@ -1300,16 +1300,6 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
           "id": "big mike",
           "name": "Cali — Big Mike",
           "productId": "big mike"
-        },
-        {
-          "id": "cali-bolo-runtz",
-          "name": "Cali — Bolo Runtz",
-          "productId": "cali-bolo-runtz"
-        },
-        {
-          "id": "cali-melted-cherries",
-          "name": "Cali — Melted Cherries",
-          "productId": "cali-melted-cherries"
         }
       ]
     }
@@ -1353,16 +1343,6 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
           "id": "big mike",
           "name": "Cali — Big Mike",
           "productId": "big mike"
-        },
-        {
-          "id": "cali-bolo-runtz",
-          "name": "Cali — Bolo Runtz",
-          "productId": "cali-bolo-runtz"
-        },
-        {
-          "id": "cali-melted-cherries",
-          "name": "Cali — Melted Cherries",
-          "productId": "cali-melted-cherries"
         }
       ]
     },
@@ -1384,16 +1364,6 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
           "id": "big mike",
           "name": "Cali — Big Mike",
           "productId": "big mike"
-        },
-        {
-          "id": "cali-bolo-runtz",
-          "name": "Cali — Bolo Runtz",
-          "productId": "cali-bolo-runtz"
-        },
-        {
-          "id": "cali-melted-cherries",
-          "name": "Cali — Melted Cherries",
-          "productId": "cali-melted-cherries"
         }
       ]
     },
