@@ -1314,7 +1314,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   "type": "Pack Original · 13 g",
   "image": "PackOriginal68_Offres.jpg",
   "video": "",
-  "description": "🎁😎🧨 PACK ORIGINAL · OFFRE 🎅🏻\n\n4 g Cali (2 sortes différentes, 2 g chacune)\n2 g Sultan Static Anonymuz\n1 g Orange Runtz Double Static\n1 g Mimosa Evo Double Static\n5 g Double Static Apiculteur Farm\n\nChoisis les deux sortes Cali et les autres références. 150 € au lieu de 200 € (50 € économisés).",
+  "description": "🎁😎🧨 PACK ORIGINAL · OFFRE 🎅🏻\n\n4 g Cali (2 sortes différentes, 2 g chacune)\n2 g Sultan Static Anonymuz\n1 g Orange Runtz Double Static\n1 g Mimosa Max Double Static\n5 g Double Static Apiculteur Farm\n\nChoisis les deux sortes Cali et les autres références. 150 € au lieu de 200 € (50 € économisés).",
   "oldPrice": 200,
   "packTotalWeight": "13 g",
   "promoEligible": false,
@@ -1395,13 +1395,13 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
       ]
     },
     {
-      "id": "mimosa-evo",
-      "label": "1 g · Mimosa Evo Double Static",
+      "id": "mimosa-max",
+      "label": "1 g · Mimosa Max Double Static",
       "options": [
         {
-          "id": "mimosa evo",
-          "name": "Apiculteur Farm — Mimosa Evo",
-          "productId": "mimosa evo"
+          "id": "nova-static-mimosa-max",
+          "name": "Nova — Mimosa Max",
+          "productId": "mimosa max"
         }
       ]
     },
