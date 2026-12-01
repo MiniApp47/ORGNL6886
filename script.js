@@ -13,6 +13,12 @@ document.addEventListener("DOMContentLoaded", function () {
       className: "telegram-canal",
       text: "✈️ Telegram ✈️",
     },
+    {
+      name: "CANAL TELEGRAM",
+      url: "https://t.me/+Ww7GQXQF_MRkNjI0",
+      className: "telegram-canal",
+      text: "✈️ Canal Telegram ✈️",
+    },
   ];
 
   // --- DONNÉES ORIGINAL68 : HASH et WEED -> 12 FARMS -> 26 PRODUITS ---
