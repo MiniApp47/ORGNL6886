@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const contactLinks = [
     {
       name: "TELEGRAM",
-      url: "https://t.me/original68off",
+      url: "https://t.me/original68vrai",
       className: "telegram-canal",
       text: "✈️ Telegram ✈️",
     },
@@ -2974,7 +2974,7 @@ ${packChoiceHTML}
       const message = formatOrderMessage();
       // Le deep link officiel Telegram ouvre le compte et place le texte en brouillon.
       // Le destinataire et le texte ne sont PAS envoyés automatiquement.
-      const link = `https://t.me/original68off?text=${encodeURIComponent(message)}`;
+      const link = `https://t.me/original68vrai?text=${encodeURIComponent(message)}`;
       if (tg?.openTelegramLink) tg.openTelegramLink(link);
       else window.open(link, "_blank", "noopener,noreferrer");
     }
