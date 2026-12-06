@@ -825,8 +825,6 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "tidebanger",
               name: "Tidebanger",
-                            outOfStock: true, // Produit indisponible : aucune commande possible
-
               flag: "🇺🇸",
               farm: "Wizard trees 🧙‍♂️🔮",
               type: "Flower",
@@ -885,8 +883,6 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
             {
               id: "antidote",
               name: "Antidote",
-                            outOfStock: true, // Produit indisponible : aucune commande possible
-
               flag: "🇺🇸",
               farm: "Wizard trees 🧙‍♂️🔮",
               type: "Flower",
