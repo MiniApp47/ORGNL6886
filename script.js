@@ -545,14 +545,14 @@ Les meilleurs h du monde 🌎🧤🏆`,
           id: "anonymuz",
           name: "ANONYMUZ FARMZ 🧙🧞‍♂️",
           icon: "🪐",
-          badgeText: "SS / FFS / 120µ • 8 références",
+          badgeText: "SS / FFS / 120µ • 6 références",
           products: [
             {
               id: "hashburger 120u",
               name: "Hashburger 120µ 🍔",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "Sultan Static ⚡",
+              type: "120µ",
               image: "ProductHSH.png",
               video: "VideoHSH.mp4",
               description: "",
@@ -620,7 +620,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                 },
               ],
             },
-            {
+           /*  {
               id: "anonymuz-tropic-guavana",
               name: "Tropic Guavana 🥭",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -686,7 +686,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 90,
                 },
               ],
-            },
+            }, */
             {
               id: "anonymuz-ice-cream-cake-grape-gas",
               name: "Ice Cream Cake X Grape Gas 🍧",
@@ -1859,11 +1859,11 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   // gardent le contrôle des restrictions d'autoplay et du mode d'écoute autorisé.
   function setupWestCoastPlayer() {
     const tracks = [
-      { artist: 'Dr. Dre', title: 'Nuthin\' But A "G" Thang', spotifyId: '5Tbpp3OLLClPJF8t1DmrFD' },
-      { artist: 'Snoop Dogg', title: 'Gin and Juice', spotifyId: '78woORB9AEjQnH08W8O2ne' },
       { artist: 'Warren G feat. Nate Dogg', title: 'Regulate', spotifyId: '1jsV2qNo1Y8r6rJ763KpdE' },
+/*       { artist: 'Dr. Dre', title: 'Nuthin\' But A "G" Thang', spotifyId: '5Tbpp3OLLClPJF8t1DmrFD' },
+      { artist: 'Snoop Dogg', title: 'Gin and Juice', spotifyId: '78woORB9AEjQnH08W8O2ne' },
       { artist: '2Pac', title: 'I Get Around', spotifyId: '4voEoczU7Ijborps9XF1n3' },
-    ];
+ */    ];
     const panel = document.getElementById('o68-music-panel');
     const fab = document.getElementById('o68-music-fab');
     const title = document.getElementById('o68-track-title');
