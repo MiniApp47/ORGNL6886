@@ -398,8 +398,44 @@ Les meilleurs h du monde 🌎🧤🏆`,
           id: "quality-can-you-taste",
           name: "QUALITY CAN YOU TASTE 🇺🇸",
           icon: "🇺🇸",
-          badgeText: "Static • 1 référence",
+          badgeText: "Static • 3 référence",
           products: [
+            {
+              id: "purplecream",
+              name: "Puple Cream 🟣",
+              flag: "🇺🇸",
+              farm: "QUALITY CAN YOU TASTE 🇺🇸",
+              type: "Static",
+              image: "ProductPEA.png",
+              video: "VideoPEA.mp4",
+              description:
+                "La Team produit d exception💎 une saveur🧑‍🍳 particulièrement unique pour les papilles Une des meilleur Farms us 🇺🇸 pas peur de le dire c est le Produit🧈 qui parle à ma place‼️🏆. \n Du vrai Caramel beurre salé 🧈",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+              ],
+            },
+            {
+              id: "amareto",
+              name: "Amaretto 🍸",
+              flag: "🇺🇸",
+              farm: "QUALITY CAN YOU TASTE 🇺🇸",
+              type: "Static",
+              image: "ProductAM.png",
+              video: "VideoAM.mp4",
+              description:
+                "La Team produit d exception💎 une saveur🧑‍🍳 particulièrement unique pour les papilles Une des meilleur Farms us 🇺🇸 pas peur de le dire c est le Produit🧈 qui parle à ma place‼️🏆. \n Du vrai Caramel beurre salé 🧈",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+              ],
+            },
             {
               id: "quality-berry-white",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -511,6 +547,23 @@ Les meilleurs h du monde 🌎🧤🏆`,
           icon: "🪐",
           badgeText: "SS / FFS / 120µ • 8 références",
           products: [
+            {
+              id: "hashburger 120u",
+              name: "Hashburger 120µ 🍔",
+              flag: "🇲🇦",
+              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
+              type: "Sultan Static ⚡",
+              image: "ProductHSH.png",
+              video: "VideoHSH.mp4",
+              description: "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2g",
+                  price: 30,
+                },
+              ],
+            },
             {
               id: "tropicali",
               name: "Tropicali 🌵",
