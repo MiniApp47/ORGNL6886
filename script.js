@@ -357,6 +357,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             },
             {
               id: "liquid-papaya",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Papaya 🥭",
               flag: "🇺🇸",
               farm: "LIQUID 🔱🇺🇸🥷",
