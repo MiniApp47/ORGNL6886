@@ -94,6 +94,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
             },
             {
               id: "Mimosa",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Mimosa 💨",
               flag: "🌴",
               farm: "Apiculteur farm 🐝🍯",
@@ -147,6 +148,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
           products: [
             {
               id: "ice cream cake",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Ice Cream Cake 🌴🍦",
               flag: "🌴",
               farm: "No Farm 🍯",
