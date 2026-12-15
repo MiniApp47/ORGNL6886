@@ -1910,6 +1910,58 @@ html.o68-captcha-locked, body.o68-captcha-locked {overflow:hidden!important;}
   .o68-packs-hub-meta { font-size: 10px; }
 }
 
+
+/* ORIGINAL68 – Anonymuz : badge nouveautés dynamique et accessible. */
+#o68-farm-strip .o68-farm-card.o68-new-farm{
+  position:relative;
+  border-color:#c49dff;
+  box-shadow:inset 0 0 0 1px #8b5dfa55,0 0 15px #8b4fff45;
+  animation:o68AnonymuzCardGlow 2.8s ease-in-out infinite;
+}
+.o68-new-badge{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(120deg,#ff4ac8,#a04aff 58%,#654bff);
+  color:#fff;
+  border:1px solid #ffbaf2;
+  border-radius:7px;
+  padding:4px 7px;
+  font-size:10px;
+  font-weight:1000;
+  line-height:1;
+  letter-spacing:1px;
+  text-shadow:0 1px 3px #4e0a51;
+  box-shadow:0 0 9px #ff5cdbaa,0 2px 6px #0008;
+  animation:o68AnonymuzNewBlink 1.65s ease-in-out infinite;
+}
+#o68-farm-strip .o68-new-badge{
+  position:absolute;
+  z-index:2;
+  top:3px;
+  right:3px;
+  transform:rotate(8deg);
+  pointer-events:none;
+}
+.o68-new-badge-inline{
+  flex-shrink:0;
+  font-size:9px;
+  padding:4px 6px;
+  border-radius:6px;
+}
+@keyframes o68AnonymuzNewBlink{
+  0%,100%{opacity:1;filter:brightness(1);box-shadow:0 0 8px #ff4dc9bb,0 2px 6px #0008;}
+  45%{opacity:.52;filter:brightness(.85);box-shadow:0 0 2px #a04aff55;}
+  65%{opacity:1;filter:brightness(1.33);box-shadow:0 0 14px #f86efde3,0 0 24px #a66aff66;}
+}
+@keyframes o68AnonymuzCardGlow{
+  0%,100%{box-shadow:inset 0 0 0 1px #8b5dfa55,0 0 9px #8b4fff45;}
+  50%{box-shadow:inset 0 0 0 1px #dc99ff88,0 0 19px #ac60ff99;}
+}
+@media (prefers-reduced-motion:reduce){
+ #o68-farm-strip .o68-farm-card.o68-new-farm,.o68-new-badge{animation:none!important;}
+}
+
 </style>
 </head>
 
