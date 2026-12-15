@@ -783,6 +783,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             },
             {
               id: "nova-static-orange-runtz",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Orange Runtz 🍬🍊",
               flag: "🇲🇦",
               farm: "NOVA ⭕️🔱 🫆",
@@ -809,6 +810,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             },
             {
               id: "nova-static-mimosa-max",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Mimosa Max 🍹⚡",
               flag: "🇲🇦",
               farm: "NOVA ⭕️🔱 🫆",
@@ -1246,6 +1248,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
 
   const packUSAStrong = {
   "id": "pack-usa-strong-300",
+  outOfStock: true, // Pack visible, mais indisponible : commande désactivée.
   "name": "🇺🇸🚀 PACK USA STRONG",
   "flag": "🇺🇸",
   "farm": "ORIGINAL68 · PACKS",
@@ -1374,6 +1377,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
 
   const packOriginal = {
   "id": "pack-original-150",
+  outOfStock: true, // Pack visible, mais indisponible : commande désactivée.
   "name": "🎁😎 PACK ORIGINAL",
   "flag": "🎁",
   "farm": "ORIGINAL68 · PACKS",
@@ -1488,6 +1492,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   // PACK ANONYMUZ inchangé (tarifs, références et logo conservés).
   const packAnonymuz = {
     id: "pack-anonymuz-100",
+  outOfStock: true, // Pack visible, mais indisponible : commande désactivée.
     name: "🌙 PACK ANONYMUZ",
     flag: "🌙",
     farm: "ANONYMUZ FARMZ",
@@ -2522,7 +2527,9 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
       )
       .join("");
 
-    const packChoiceHTML = Array.isArray(product.packSlots)
+    const packChoiceHTML = Array.isArray(product.packSlots) && product.outOfStock
+      ? `<div class="o68-pack-box"><p class="original68-stock-label" role="status" style="width:100%;margin:0">⛔ RUPTURE DE STOCK — Ce pack est temporairement indisponible.</p></div>`
+      : Array.isArray(product.packSlots)
       ? `<div class="o68-pack-box">
           <div class="o68-pack-deal">${escapeHtml(product.name)} <span><s>${Number(product.oldPrice).toFixed(0)} €</s> <b>${Number(product.tarifs[0].price).toFixed(0)} €</b></span></div>
           <p class="o68-pack-note">Choisis une référence par ligne. Le pack comprend ${escapeHtml(product.packTotalWeight || "5,5 g")} au total.</p>
