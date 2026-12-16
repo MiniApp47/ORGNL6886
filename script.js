@@ -37,14 +37,31 @@ document.addEventListener("DOMContentLoaded", function () {
           id: "anonymuz",
           name: "ANONYMUZ FARMZ 🧙🧞‍♂️",
           icon: "🪐",
-          badgeText: "SS / FFS / 120µ • 6 références",
+          badgeText: "SS / FFS / 120u • 6 références",
           products: [
             {
+              id: "hashburger 120u",
+              name: "Hashburger 120µ 🍔",
+              flag: "🇲🇦",
+              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
+              type: "120u",
+              image: "ProductHSH.png",
+              video: "VideoHSH.mp4",
+              description: "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2g",
+                  price: 30,
+                },
+              ],
+            },
+              {
               id: "Black Cherry",
               name: "Black Cherry Gelato 🍒",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
+              type: "120u",
               image: "ProductBCH.png",
               video: "VideoBCH.mp4",
               description: "",
@@ -61,7 +78,7 @@ document.addEventListener("DOMContentLoaded", function () {
               name: "Insane Pound Cake 🍪",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
+              type: "120u",
               image: "ProductINS.png",
               video: "VideoINS.mp4",
               description: "",
@@ -78,10 +95,46 @@ document.addEventListener("DOMContentLoaded", function () {
               name: "Zlushi 🫖",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
+              type: "120u",
               image: "ProductZLU.png",
               video: "VideoZLU.mp4",
               description: "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2g",
+                  price: 30,
+                },
+              ],
+            },
+            {
+              id: "anonymuz-ice-cream-cake-grape-gas",
+              name: "Ice Cream Cake X Grape Gas 🍧",
+              flag: "🇲🇦",
+              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
+              type: "120u",
+              image: "ProductIC.png",
+              video: "VideoIC.mov",
+              description:
+                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2g",
+                  price: 30,
+                },
+              ],
+            },
+            {
+              id: "anonymuz-Tropicali",
+              name: "TropiCookies 🐲",
+              flag: "🇲🇦",
+              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
+              type: "120u",
+              image: "ProductTC.png",
+              video: "VideoTC.mov",
+              description:
+                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
               promoEligible: false,
               tarifs: [
                 {
@@ -196,19 +249,24 @@ document.addEventListener("DOMContentLoaded", function () {
               ],
             },
             {
-              id: "hashburger 120u",
-              name: "Hashburger 120µ 🍔",
+              id: "anonymuz-tropicali",
+              name: "Tropicali 🏝️🍹",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
-              image: "ProductHSH.png",
-              video: "VideoHSH.mp4",
-              description: "",
+              type: "Fresh Frozen 🧊",
+              image: "ProductTI.png",
+              video: "VideoTI.mov",
+              description:
+                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
               promoEligible: false,
               tarifs: [
                 {
-                  weight: "2g",
-                  price: 30,
+                  weight: "1g",
+                  price: 20,
+                },
+                {
+                  weight: "5g",
+                  price: 90,
                 },
               ],
             },
@@ -243,28 +301,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 {
                   weight: "2g",
                   price: 50,
-                },
-              ],
-            },
-            {
-              id: "anonymuz-tropicali",
-              name: "Tropicali 🏝️🍹",
-              flag: "🇲🇦",
-              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "Fresh Frozen 🧊",
-              image: "ProductTI.png",
-              video: "VideoTI.mov",
-              description:
-                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
-              promoEligible: false,
-              tarifs: [
-                {
-                  weight: "1g",
-                  price: 20,
-                },
-                {
-                  weight: "5g",
-                  price: 90,
                 },
               ],
             },
@@ -335,42 +371,6 @@ document.addEventListener("DOMContentLoaded", function () {
                 },
               ],
             }, */
-            {
-              id: "anonymuz-ice-cream-cake-grape-gas",
-              name: "Ice Cream Cake X Grape Gas 🍧",
-              flag: "🇲🇦",
-              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
-              image: "ProductIC.png",
-              video: "VideoIC.mov",
-              description:
-                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
-              promoEligible: false,
-              tarifs: [
-                {
-                  weight: "2g",
-                  price: 30,
-                },
-              ],
-            },
-            {
-              id: "anonymuz-Tropicali",
-              name: "TropiCookies 🐲",
-              flag: "🇲🇦",
-              farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
-              type: "120µ",
-              image: "ProductTC.png",
-              video: "VideoTC.mov",
-              description:
-                "Laisser vous emporter par la magie d Anonymuz Hash Forger en enfer 🧞‍♂️🧞‍♀️conçu pour vous libérer du stress il apportera de la créativité 💭🤔vous amènera dans des moments d’euphorie🤯🤣 une sensation de liberté s installera en vous une agréable façon de se detendre et de se sentir léger dès la premier inhalation \n Pour les saveur c un régale pour les papilles 👅les strain son très représentatif de leur arômes unique conçu par un chef étoilé ⭐️🧑‍🍳10/10🏆 \n Je vous laisse déguste et découvrir la magie d Anonymuz par vous même 🧙👿 ",
-              promoEligible: false,
-              tarifs: [
-                {
-                  weight: "2g",
-                  price: 30,
-                },
-              ],
-            },
           ],
         },
 
