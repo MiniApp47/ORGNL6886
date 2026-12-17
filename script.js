@@ -413,6 +413,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
           products: [
             {
               id: "mimosa evo",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               name: "mimosa evo 🎸",
               flag: "🌴",
               farm: "Apiculteur farm 🐝🍯",
@@ -1325,82 +1326,8 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
 
 
 
-  // PACKS · Nouvelle sélection du 30/11/2026. Tous les packs sont regroupés.
+  // Catalogue packs : seules les offres USA Strong et Anonymuz restent visibles.
   const packPromoImage = "PackOriginal68_Offres.jpg";
-  const packUSA = {
-  "id": "pack-usa-170",
-  "name": "🇺🇸 PACK USA",
-  "flag": "🇺🇸",
-  "farm": "ORIGINAL68 · PACKS",
-  "type": "Pack USA · 5,5 g",
-  "image": "PackOriginal68_Offres.jpg",
-  "video": "",
-  "description": "🇺🇸 PACK USA · OFFRE 🎁\n\n1 g Static Room\n1 g Humboldt\n3,5 g Bolo Runtz ou Melted Cherries\n\nChoisis les références. 170 € au lieu de 200 € (30 € économisés).",
-  "oldPrice": 200,
-  "packTotalWeight": "5,5 g",
-  "promoEligible": false,
-  "tarifs": [
-    {
-      "weight": "1 pack 5,5 g",
-      "price": 170
-    }
-  ],
-  "packSlots": [
-    {
-      "id": "staticroom",
-      "label": "1 g · Static Room",
-      "options": [
-        {
-          "id": "staticroom-cereal-milk",
-          "name": "Static Room — Cereal Milk",
-          "productId": "staticroom-cereal-milk"
-        },
-        {
-          "id": "staticroom-white-runtz",
-          "name": "Static Room — White Runtz",
-          "productId": "staticroom-white-runtz"
-        }
-      ]
-    },
-    {
-      "id": "humboldt",
-      "label": "1 g · Humboldt",
-      "options": [
-        {
-          "id": "humboldt-grape-gas",
-          "name": "Humboldt — Grape Gas",
-          "productId": "humboldt-grape-gas"
-        },
-        {
-          "id": "humboldt-red-bull",
-          "name": "Humboldt — Red Bull",
-          "productId": "humboldt-red-bull"
-        },
-        {
-          "id": "humboldt-purple-dream",
-          "name": "Humboldt — Purple Dream",
-          "productId": "humboldt-purple-dream"
-        }
-      ]
-    },
-    {
-      "id": "cali-bag",
-      "label": "3,5 g · Bolo Runtz ou Melted Cherries",
-      "options": [
-        {
-          "id": "cali-bolo-runtz",
-          "name": "Cali — Bolo Runtz",
-          "productId": "cali-bolo-runtz"
-        },
-        {
-          "id": "cali-melted-cherries",
-          "name": "Cali — Melted Cherries",
-          "productId": "cali-melted-cherries"
-        }
-      ]
-    }
-  ]
-};
 
   const packUSAStrong = {
   "id": "pack-usa-strong-300",
@@ -1531,165 +1458,48 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   ]
 };
 
-  const packOriginal = {
-  "id": "pack-original-150",
-  outOfStock: true, // Pack visible, mais indisponible : commande désactivée.
-  "name": "🎁😎 PACK ORIGINAL",
-  "flag": "🎁",
-  "farm": "ORIGINAL68 · PACKS",
-  "type": "Pack Original · 13 g",
-  "image": "PackOriginal68_Offres.jpg",
-  "video": "",
-  "description": "🎁😎🧨 PACK ORIGINAL · OFFRE 🎅🏻\n\n4 g Cali (2 sortes différentes, 2 g chacune)\n2 g Sultan Static Anonymuz\n1 g Orange Runtz Double Static\n1 g Mimosa Max Double Static\n5 g Double Static Apiculteur Farm\n\nChoisis les deux sortes Cali et les autres références. 150 € au lieu de 200 € (50 € économisés).",
-  "oldPrice": 200,
-  "packTotalWeight": "13 g",
-  "promoEligible": false,
-  "tarifs": [
-    {
-      "weight": "1 pack 13 g",
-      "price": 150
-    }
-  ],
-  "packSlots": [
-    {
-      "id": "cali-variete-1",
-      "label": "2 g · Cali — première variété",
-      "options": [
-        {
-          "id": "candy fumez ",
-          "name": "Cali — Candy Fumez",
-          "productId": "candy fumez "
-        },
-        {
-          "id": "Animal tree",
-          "name": "Cali — Animal Tree",
-          "productId": "Animal tree"
-        },
-        {
-          "id": "big mike",
-          "name": "Cali — Big Mike",
-          "productId": "big mike"
-        }
-      ]
-    },
-    {
-      "id": "cali-variete-2",
-      "label": "2 g · Cali — deuxième variété (différente)",
-      "options": [
-        {
-          "id": "candy fumez ",
-          "name": "Cali — Candy Fumez",
-          "productId": "candy fumez "
-        },
-        {
-          "id": "Animal tree",
-          "name": "Cali — Animal Tree",
-          "productId": "Animal tree"
-        },
-        {
-          "id": "big mike",
-          "name": "Cali — Big Mike",
-          "productId": "big mike"
-        }
-      ]
-    },
-    {
-      "id": "sultan",
-      "label": "2 g · Sultan Static Anonymuz",
-      "options": [
-        {
-          "id": "tropicali",
-          "name": "Anonymuz — Tropicali",
-          "productId": "tropicali"
-        },
-        {
-          "id": "Tangie",
-          "name": "Anonymuz — Tangie",
-          "productId": "Tangie"
-        }
-      ]
-    },
-    {
-      "id": "orange-runtz",
-      "label": "1 g · Orange Runtz Double Static",
-      "options": [
-        {
-          "id": "nova-static-orange-runtz",
-          "name": "Nova — Orange Runtz",
-          "productId": "nova-static-orange-runtz"
-        }
-      ]
-    },
-    {
-      "id": "mimosa-max",
-      "label": "1 g · Mimosa Max Double Static",
-      "options": [
-        {
-          "id": "nova-static-mimosa-max",
-          "name": "Nova — Mimosa Max",
-          "productId": "mimosa max"
-        }
-      ]
-    },
-    {
-      "id": "double-static-apiculteur",
-      "label": "5 g · Double Static Apiculteur Farm",
-      "options": [
-        {
-          "id": "mimosa evo",
-          "name": "Apiculteur Farm — Mimosa Evo (5 g)",
-          "productId": "mimosa evo"
-        }
-      ]
-    }
-  ]
-};
+  // Pack Anonymuz réactivé : 2 g de chaque famille, toutes les variétés
+  // réellement présentes et disponibles sont proposées automatiquement.
+  // Ainsi, le sélecteur reste à jour quand les produits changent.
+  const anonymuzPackProducts = appData
+    .find(category => category.id === "RESINE")?.farms
+    ?.find(farm => farm.id === "anonymuz")?.products || [];
+  const anonymuzPackOptions = (typeLabel) => anonymuzPackProducts
+    .filter(product => !product.outOfStock && String(product.type || "").toLowerCase().includes(typeLabel))
+    .map(product => ({ id: product.id, name: product.name, productId: product.id }));
 
-  // PACK ANONYMUZ inchangé (tarifs, références et logo conservés).
   const packAnonymuz = {
     id: "pack-anonymuz-100",
-  outOfStock: true, // Pack visible, mais indisponible : commande désactivée.
     name: "🌙 PACK ANONYMUZ",
     flag: "🌙",
     farm: "ANONYMUZ FARMZ",
     type: "Pack Anonymuz · 6 g",
     image: "logos-farms/FarmAnonymuz.png",
     video: "",
-    description: "🌙 PACK ANONYMUZ · 6 g AU TOTAL\n\n2 g de Sultan Static\n2 g de Fresh Frozen Sift\n2 g de 120µ\n\nChoisis une variété pour chaque type. Prix spécial : 100 € au lieu de 120 € (20 € économisés).",
+    description: "🌙 PACK ANONYMUZ · 6 g AU TOTAL\n\n2 g Sultan Static au choix\n2 g Fresh Frozen au choix\n2 g 120u au choix\n\nChoisis une variété disponible pour chaque type. Prix spécial : 100 € au lieu de 120 € (20 € économisés).",
     oldPrice: 120,
     packTotalWeight: "6 g",
     promoEligible: false,
-    tarifs: [{weight:"1 pack 6g", price:100}],
+    tarifs: [{weight: "1 pack 6g", price: 100}],
     packSlots: [
-      {id:"sultan", label:"2 g · Sultan Static", options:[
-        {id:"sultan-tropicali", name:"Tropicali", productId:"tropicali"},
-        {id:"sultan-tangie", name:"Tangie", productId:"Tangie"}
-      ]},
-      {id:"fresh", label:"2 g · Fresh Frozen Sift", options:[
-        {id:"frozen-tropicali", name:"Tropicali", productId:"anonymuz-tropicali"},
-        {id:"frozen-guavana", name:"Tropic Guavana", productId:"anonymuz-tropic-guavana"},
-        {id:"frozen-cherry", name:"Tropic Cherry", productId:"anonymuz-tropic-cherry"},
-        {id:"frozen-white-tropicali", name:"White Tropicali", productId:"anonymuz-white-tropicali"}
-      ]},
-      {id:"120u", label:"2 g · 120µ", options:[
-        {id:"120u-ice-cream-grape", name:"Ice Cream Cake X Grape Gas", productId:"anonymuz-ice-cream-cake-grape-gas"},
-        {id:"120u-tropicookies", name:"TropiCookies", productId:"anonymuz-Tropicali"}
-      ]}
+      {id: "sultan", label: "2 g · Sultan Static au choix", options: anonymuzPackOptions("sultan static")},
+      {id: "fresh", label: "2 g · Fresh Frozen au choix", options: anonymuzPackOptions("fresh frozen")},
+      {id: "120u", label: "2 g · 120u au choix", options: anonymuzPackOptions("120u")}
     ]
   };
   // Un seul point d'entrée PACKS sur l'accueil et dans l'onglet Farms.
-  // Au clic : les quatre offres conservent leurs fiches et sélecteurs individuels.
+  // Au clic : USA Strong (état stock inchangé) et Anonymuz (choix réactivés).
   const PACK_FARM_ID = "original68-packs-collectif";
   appData.unshift({
     id: "PACKS", name: "PACKS 🎁", quality: "PACKS",
-    image: packPromoImage, icon: "🎁", farmCount: 1, productCount: 4,
+    image: packPromoImage, icon: "🎁", farmCount: 1, productCount: 2,
     farms: [
       {
         id: PACK_FARM_ID,
         name: "🎁 PACKS ORIGINAL68",
         icon: "🎁",
-        badgeText: "4 offres · de 100 € à 300 €",
-        products: [packUSA, packUSAStrong, packOriginal, packAnonymuz]
+        badgeText: "2 offres · de 100 € à 300 €",
+        products: [packUSAStrong, packAnonymuz]
       }
     ]
   });
@@ -1836,8 +1646,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
     });
   }
 
-  // Par défaut, on montre une SEULE carte pour les quatre packs.
-  // Quand on sélectionne PACKS (catégorie ou farm), on déroule les quatre offres.
+  // Par défaut, une seule carte PACKS : au clic, les deux offres apparaissent.
   // Une recherche textuelle continue à trouver les packs individuellement.
   const isPackPreview = (farm) =>
     farm.id === PACK_FARM_ID &&
@@ -1875,7 +1684,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
       `<button type="button" class="o68-farm-card ${discoveryFarm === "ALL" ? "active" : ""}" data-discovery-farm="ALL" aria-pressed="${discoveryFarm === "ALL"}"><span class="o68-farm-placeholder">✦</span><strong>TOUTES LES FARMS</strong><small>Voir tout</small></button>`,
       ...filteredFarms.map(
         (f) =>
-          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${f.id === "anonymuz" ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${f.id === "anonymuz" ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "4 PACKS" : `${f.products.length} réf.`}</small></button>`,
+          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${f.id === "anonymuz" ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${f.id === "anonymuz" ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "2 PACKS" : `${f.products.length} réf.`}</small></button>`,
       ),
     ].join("");
     const search = discoverySearch.toLocaleLowerCase("fr-FR");
@@ -1901,7 +1710,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
         return { farm, products };
       })
       .filter((g) => g.products.length);
-    // Le compteur affiche 1 entrée pour le groupe fermé, 4 après ouverture.
+    // Le compteur affiche 1 entrée pour le groupe fermé, 2 après ouverture.
     const count = groups.reduce((n, g) => n + (isPackPreview(g.farm) ? 1 : g.products.length), 0);
     document.getElementById("o68-results-count").textContent =
       `${count} résultat${count > 1 ? "s" : ""}`;
@@ -1914,13 +1723,13 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
     target.innerHTML = groups
       .map(({ farm, products }) => {
         if (isPackPreview(farm)) {
-          return `<button type="button" class="o68-packs-hub" data-pack-open aria-label="Découvrir les 4 packs Original68">
+          return `<button type="button" class="o68-packs-hub" data-pack-open aria-label="Découvrir les 2 packs Original68">
             <img class="o68-packs-hub-image" src="${escapeHtml(packPromoImage)}" alt="Visuel Original68" loading="lazy">
             <span class="o68-packs-hub-content">
               <span class="o68-packs-hub-kicker">✦ OFFRES SPÉCIALES</span>
               <strong>🎁 PACKS ORIGINAL68</strong>
-              <span class="o68-packs-hub-meta">4 packs réunis au même endroit</span>
-              <span class="o68-packs-hub-action">Voir les 4 packs <span aria-hidden="true">›</span></span>
+              <span class="o68-packs-hub-meta">2 packs réunis au même endroit</span>
+              <span class="o68-packs-hub-action">Voir les 2 packs <span aria-hidden="true">›</span></span>
             </span>
           </button>`;
         }
@@ -2694,7 +2503,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
             return `<label class="o68-pack-choice" for="o68-pack-select-${escapeHtml(slot.id)}">
               <span>${escapeHtml(slot.label)}</span>
               <select id="o68-pack-select-${escapeHtml(slot.id)}" class="o68-pack-select" data-slot-id="${escapeHtml(slot.id)}">
-                ${available.map(opt => `<option value="${escapeHtml(opt.id)}" ${product.id === "pack-original-150" && slot.id === "cali-variete-2" && available.indexOf(opt) === 1 ? "selected" : ""}>${escapeHtml(opt.name)}</option>`).join("")}
+                ${available.map(opt => `<option value="${escapeHtml(opt.id)}" >${escapeHtml(opt.name)}</option>`).join("")}
               </select></label>`;
           }).join("")}
           <p class="o68-pack-fixed-notice" role="note">⚠️ Les produits de ce pack ne sont pas interchangeables. Seules les références proposées ci-dessus peuvent être choisies : aucun échange contre un autre produit n’est possible.</p>
@@ -3001,7 +2810,7 @@ ${packChoiceHTML}
       if (!pageId) return;
       if (pageId === "page-contact") renderContactPage();
       if (pageId === "page-home") {
-        // Accueil = aperçu compact ; les 4 packs se déroulent au clic.
+        // Accueil = aperçu compact ; les deux packs se déroulent au clic.
         discoveryCategory = "ALL";
         discoveryFarm = "ALL";
         currentView = "discovery";
@@ -3153,14 +2962,6 @@ ${packChoiceHTML}
               showNotification("Cette référence est en rupture : choisis-en une autre."); return;
             }
             packSelections.push({id:selectedOption.id, slot:slot.label, name:selectedOption.name});
-          }
-          if (product.id === "pack-original-150") {
-            const cali1 = packSelections.find(s => s.slot.startsWith("2 g · Cali — première"));
-            const cali2 = packSelections.find(s => s.slot.startsWith("2 g · Cali — deuxième"));
-            if (!cali1 || !cali2 || cali1.id === cali2.id) {
-              showNotification("Choisis deux variétés Cali différentes pour ce pack.");
-              return;
-            }
           }
         }
         addToCart(btn.dataset.productId, selected.weight, selected.price, packSelections);
