@@ -31,8 +31,60 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "Original68_Fond.jpg",
       icon: "🍫",
       productCount: 24,
-      farmCount: 11,
+      farmCount: 12,
       farms: [
+         {
+          id: "Calimousse",
+          name: "Cali mousse 🇺🇸",
+          icon: "🇺🇸",
+          badgeText: "Cali Mousse • 2 références",
+          products: [
+            {
+              id: "oreoz",
+              name: "oreoz 🍪",
+              flag: "🍪",
+              farm: "Cali mousse 🇺🇸",
+              type: "Cali mousse 🇺🇸",
+              image: "ProductORZ.png",
+              video: "VideoORZ.mp4",
+              description:
+                "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "5g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 60,
+                },
+              ],
+            },
+            {
+              id: "ice cream cake",
+              name: "Ice Cream Cake 🌴🍦",
+              flag: "🌴",
+              farm: "Cali mousse 🇺🇸",
+              type: "Cali mousse 🇺🇸",
+              image: "ProductICCC.png",
+              video: "VideoICCC.mp4",
+              description:
+                "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "5g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 60,
+                },
+              ],
+            },
+          ],
+        },
           {
           id: "anonymuz",
           name: "ANONYMUZ FARMZ 🧙🧞‍♂️",
@@ -1463,7 +1515,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   // Ainsi, le sélecteur reste à jour quand les produits changent.
   const anonymuzPackProducts = appData
     .find(category => category.id === "RESINE")?.farms
-    ?.find(farm => farm.id === "anonymuz")?.products || [];
+    ?.find(farm => ["anonymuz", "Calimousse"].includes(farm.id))?.products || [];
   const anonymuzPackOptions = (typeLabel) => anonymuzPackProducts
     .filter(product => !product.outOfStock && String(product.type || "").toLowerCase().includes(typeLabel))
     .map(product => ({ id: product.id, name: product.name, productId: product.id }));
@@ -1684,7 +1736,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
       `<button type="button" class="o68-farm-card ${discoveryFarm === "ALL" ? "active" : ""}" data-discovery-farm="ALL" aria-pressed="${discoveryFarm === "ALL"}"><span class="o68-farm-placeholder">✦</span><strong>TOUTES LES FARMS</strong><small>Voir tout</small></button>`,
       ...filteredFarms.map(
         (f) =>
-          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${f.id === "anonymuz" ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${f.id === "anonymuz" ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "2 PACKS" : `${f.products.length} réf.`}</small></button>`,
+          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${["anonymuz", "Calimousse"].includes(f.id) ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${["anonymuz", "Calimousse"].includes(f.id) ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "2 PACKS" : `${f.products.length} réf.`}</small></button>`,
       ),
     ].join("");
     const search = discoverySearch.toLocaleLowerCase("fr-FR");
@@ -1733,7 +1785,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
             </span>
           </button>`;
         }
-        const heading = `<div class="o68-farm-group-heading">${discoveryFarmVisual(farm)}<strong>${escapeHtml(farm.name)}</strong>${farm.id === "anonymuz" ? '<span class="o68-new-badge o68-new-badge-inline" aria-label="Nouveautés">NEW</span>' : ""}<small>${products.length} produit${products.length > 1 ? "s" : ""}</small></div>`;
+        const heading = `<div class="o68-farm-group-heading">${discoveryFarmVisual(farm)}<strong>${escapeHtml(farm.name)}</strong>${["anonymuz", "Calimousse"].includes(farm.id) ? '<span class="o68-new-badge o68-new-badge-inline" aria-label="Nouveautés">NEW</span>' : ""}<small>${products.length} produit${products.length > 1 ? "s" : ""}</small></div>`;
         const cards = products
           .map((product) => {
             const minPrice = Math.min(
