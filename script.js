@@ -52,12 +52,12 @@ document.addEventListener("DOMContentLoaded", function () {
               promoEligible: false,
               tarifs: [
                 {
-                  weight: "5g",
-                  price: 30,
+                  weight: "2,5g",
+                  price: 20,
                 },
                 {
-                  weight: "10g 🎁",
-                  price: 60,
+                  weight: "10g",
+                  price: 70,
                 },
               ],
             },
