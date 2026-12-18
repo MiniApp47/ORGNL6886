@@ -457,7 +457,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
             },
           ],
         },
-         {
+         /* {
           id: "no-farm",
           name: "Apiculteur farm 🐝🍯",
           icon: "🌴",
@@ -533,8 +533,8 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
               ],
             },
           ],
-        },
-         {
+        }, */
+         /* {
           id: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
           name: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
           icon: "🌴",
@@ -564,7 +564,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
               ],
             },
           ],
-        },
+        }, */
         {
           id: "sifty-kreme",
           name: "SIFTY KREME ☄️🔥🇺🇸",
@@ -605,7 +605,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           id: "humboldt",
           name: "HUMBOLDT 🥇⚠️",
           icon: "🇺🇸",
-          badgeText: "Static • 3 références",
+          badgeText: "Static • 1 références",
           products: [
             {
               id: "humboldt-grape-gas",
@@ -624,7 +624,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                 },
               ],
             },
-            {
+           /*  {
               id: "humboldt-red-bull",
               outOfStock: true, // Produit indisponible : aucune commande possible
               name: "RED BULL 🥤🤯",
@@ -660,16 +660,16 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 60,
                 },
               ],
-            },
+            }, */
           ],
         },
           {
           id: "staticroom",
           name: "STATICROOM 🧤🫆💗",
           icon: "🇺🇸",
-          badgeText: "Static • 2 références",
+          badgeText: "Static • 1 références",
           products: [
-            {
+            /* {
               id: "staticroom-white-runtz",
               outOfStock: true, // Produit indisponible : aucune commande possible
               name: "White Runtz🌴🍦",
@@ -687,7 +687,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 60,
                 },
               ],
-            },
+            }, */
             {
               id: "staticroom-cereal-milk",
               name: "Cereal milk 🥛🍪",
@@ -712,7 +712,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           id: "liquid-farm",
           name: "LIQUID FARM 🔱🇺🇸🥷",
           icon: "🇺🇸",
-          badgeText: "Wpff • 4 références",
+          badgeText: "Wpff • 1 références",
           products: [
             {
               id: "Red planet",
@@ -732,7 +732,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                 },
               ],
             },
-            {
+            /* {
               id: "liquid-Gas Light 💡",
               outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Gas Light 💡",
@@ -788,14 +788,14 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 30,
                 },
               ],
-            },
+            }, */
           ],
         },
         {
           id: "quality-can-you-taste",
           name: "QUALITY CAN YOU TASTE 🇺🇸",
           icon: "🇺🇸",
-          badgeText: "Static • 3 référence",
+          badgeText: "Static • 2 référence",
           products: [
             {
               id: "purplecream",
@@ -833,7 +833,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                 },
               ],
             },
-            {
+            /* {
               id: "quality-berry-white",
               outOfStock: true, // Produit indisponible : aucune commande possible
               name: "Berry White 🍓",
@@ -851,7 +851,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 30,
                 },
               ],
-            },
+            }, */
           ],
         },
          {
@@ -884,7 +884,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             },
           ],
         },
-         {
+        /*  {
           id: "paradise-valley",
           name: "PARADISE VALLEY 🇮🇹🇲🇦",
           icon: "🌴",
@@ -937,8 +937,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
               ],
             },
           ],
-        },
-           {
+        }, */
+          /*  {
           id: "nova-farm",
           name: "NOVA FARM⭕️🔱 🫆",
           icon: "💠",
@@ -1045,8 +1045,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
               ],
             },
           ],
-        },
- {
+        }, */
+ /* {
           id: "golden-drytech",
           name: "GOLDEN DRYTECH FARM ✨",
           icon: "🏆",
@@ -1071,7 +1071,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
               ],
             },
           ],
-        },
+        }, */
       ],
     },
     {
@@ -1087,7 +1087,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           id: "Wizard trees 🧙‍♂️🔮",
           name: "Wizard trees 🧙‍♂️🔮",
           icon: "🇺🇸",
-          badgeText: "Bags • 4 références",
+          badgeText: "Bags • 2 références",
           products: [
             {
               id: "tidebanger",
@@ -1117,7 +1117,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                 },
               ],
             },
-            {
+            /* {
               id: "flashbang",
               name: "Flashbang",
                             outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1146,7 +1146,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                   price: 300,
                 },
               ],
-            },
+            }, */
             {
               id: "antidote",
               name: "Antidote",
@@ -1175,7 +1175,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                 },
               ],
             },
-            {
+            /* {
               id: "riptide",
               name: "Riptide",
                             outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1204,16 +1204,16 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                   price: 300,
                 },
               ],
-            },
+            }, */
           ],
         },
         {
           id: "Flower spain 🇪🇸",
           name: "Flower spain 🇪🇸",
           icon: "🇪🇸",
-          badgeText: "Bags • 2 références",
+          badgeText: "Bags • 0 références",
           products: [
-            {
+           /*  {
               id: "OreoZ",
               name: "OreoZ 🍪",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1258,7 +1258,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                   price: 70,
                 },
               ],
-            },
+            }, */
           ],
         },
         {
