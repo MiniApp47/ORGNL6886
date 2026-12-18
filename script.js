@@ -259,8 +259,8 @@ document.addEventListener("DOMContentLoaded", function () {
               ],
             },
             {
-              id: "Ice Cream Cake",
-              name: "Ice Cream Cake 🍦",
+              id: "Lemon Cherry Gelato",
+              name: "Lemon Cherry Gelato 🍦",
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
               type: "Fresh Frozen 🧊",
