@@ -33,6 +33,36 @@ document.addEventListener("DOMContentLoaded", function () {
       productCount: 24,
       farmCount: 12,
       farms: [
+        {
+          id: "No Farm 🍯",
+          name: "No Farm 🍯",
+          icon: "🌴",
+          badgeText: "No Farm • 1 référence",
+          products: [
+            {
+              id: "PapayaSunset",
+              name: "Papaya Sunset 🍈",
+              flag: "🌴",
+              farm: "No Farm 🍯",
+              type: "45/73/120u",
+              image: "ProductPPS.png",
+              video: "VideoPPS.mp4",
+              description:
+                "",
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "5g",
+                  price: 30,
+                },
+                {
+                  weight: "10g 🎁",
+                  price: 60,
+                },
+              ],
+            },
+          ],
+        },
          {
           id: "Calimousse",
           name: "Cali mousse 🇺🇸",
@@ -426,7 +456,7 @@ document.addEventListener("DOMContentLoaded", function () {
           ],
         },
 
-         {
+        /*  {
           id: "caliplates",
           name: "Caliplates 🌴🧨",
           icon: "🍬",
@@ -456,7 +486,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
               ],
             },
           ],
-        },
+        }, */
          /* {
           id: "no-farm",
           name: "Apiculteur farm 🐝🍯",
